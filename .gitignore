@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+.venv/
+.env
+
+data/*.bin
+data/*.meta.json
+outputs/
+checkpoints/
+
+*.pt
+*.pth
+*.safetensors
+training_args.bin
